@@ -1,3 +1,5 @@
-import ButtonPrimary from "./ButtonPrimary";
+import ButtonPrimary from "./ButtonPrimary"
+import ButtonWhite from "./ButtonWhite"
+import VideoPlayBtn from "./VideoPlayBtn"
 
-export { ButtonPrimary };
+export { ButtonPrimary, ButtonWhite, VideoPlayBtn }

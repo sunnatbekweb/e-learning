@@ -4,11 +4,17 @@ import Link from "next/link"
 
 const Header = () => {
 	return (
-		<header className="pt-5 pb-6 border-b border-b-white-95">
+		<header className="sticky top-0 z-10 pt-5 pb-6 border-b border-b-white-95 bg-white">
 			<div className="container flex items-center justify-between">
 				<div className="flex items-center gap-[50px] lg:gap-[75px]">
 					<Link href="/">
-						<Image src={"/icons/Logo.svg"} width={54} height={54} alt="Logo" />
+						<Image
+							src={"/icons/Logo.svg"}
+							width={54}
+							height={54}
+							alt="Logo"
+							className="w-10 h-10 lg:w-14 lg:h-14"
+						/>
 					</Link>
 					<ul className="hidden md:flex items-center gap-[25px] lg:gap-[50px]">
 						<li className="text-sm lg:text-base">
